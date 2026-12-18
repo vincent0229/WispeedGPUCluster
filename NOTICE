@@ -1,3 +1,18 @@
+Wispeed GPUCluster
+Copyright 2026 Wispeed GPUCluster Authors
+
+Wispeed GPUCluster is an independent fork of GPUWorks
+(https://github.com/flitai-io/gpuworks, Copyright 2026 The GPUWorks Authors),
+licensed under the Apache License, Version 2.0 (see LICENSE).
+Modifications in this fork: replacement of the brand logo and favicon assets.
+It is not affiliated with or endorsed by the GPUWorks project. The Wispeed
+GPUCluster logo is an original mark owned by the Wispeed GPUCluster Authors
+and is not part of the upstream GPUWorks project.
+
+The original NOTICE of the upstream project follows.
+
+================================================================================
+
 GPUWorks
 Copyright 2026 The GPUWorks Authors
 
